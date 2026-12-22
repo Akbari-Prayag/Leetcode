@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Akbari-Prayag/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Akbari-Prayag/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akbari-Prayag/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 | [2747-count-zero-request-servers](https://github.com/Akbari-Prayag/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Akbari-Prayag/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Akbari-Prayag/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Akbari-Prayag/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Akbari-Prayag/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Akbari-Prayag/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Akbari-Prayag/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Akbari-Prayag/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Akbari-Prayag/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Akbari-Prayag/Leetcode/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/Akbari-Prayag/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Akbari-Prayag/Leetcode/tree/master/1096-brace-expansion-ii) |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Akbari-Prayag/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Akbari-Prayag/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akbari-Prayag/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 | [2747-count-zero-request-servers](https://github.com/Akbari-Prayag/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Akbari-Prayag/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Akbari-Prayag/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -298,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Akbari-Prayag/Leetcode/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Akbari-Prayag/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Akbari-Prayag/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Akbari-Prayag/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -328,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Akbari-Prayag/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Akbari-Prayag/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Akbari-Prayag/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -350,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/Akbari-Prayag/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Akbari-Prayag/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akbari-Prayag/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2708-maximum-strength-of-a-group](https://github.com/Akbari-Prayag/Leetcode/tree/master/2708-maximum-strength-of-a-group) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Akbari-Prayag/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3273-minimum-amount-of-damage-dealt-to-bob](https://github.com/Akbari-Prayag/Leetcode/tree/master/3273-minimum-amount-of-damage-dealt-to-bob) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Akbari-Prayag/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
