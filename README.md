@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Akbari-Prayag/Leetcode/tree/master/0278-first-bad-version) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Akbari-Prayag/Leetcode/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1201-ugly-number-iii](https://github.com/Akbari-Prayag/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Akbari-Prayag/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -534,4 +535,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Akbari-Prayag/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Akbari-Prayag/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
